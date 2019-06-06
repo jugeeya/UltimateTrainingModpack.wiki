@@ -2,12 +2,13 @@ Welcome to the UltimateTrainingModpack wiki!
 
 # Features
 Toggles are changed with taunts, with the following functionality:
-- *Up taunt*: Hitbox Visualization
-- *Down taunt*: Force CPU Options
-- *Side taunt*: Force CPU DI
+- **Up taunt**: Hitbox Visualization
+- **Down taunt**: Force CPU Options
+- **Side taunt**: Force CPU DI
 
 ## Hitbox Visualization
 Hitbox visualization is toggled on or off with up taunt. Currently, hitboxes and grabboxes are supported.
+![](https://gfycat.com/BreakableInfatuatedAfricanporcupine)
 
 ## Force CPU Options
 ### Mash airdodge
