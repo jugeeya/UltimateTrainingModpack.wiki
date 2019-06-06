@@ -8,7 +8,7 @@ Toggles are changed with taunts, with the following functionality:
 
 ## Hitbox Visualization
 Hitbox visualization is toggled on or off with up taunt. Currently, hitboxes and grabboxes are supported.
-![](https://gfycat.com/BreakableInfatuatedAfricanporcupine)
+![](https://giant.gfycat.com/BreakableInfatuatedAfricanporcupine.webm)
 
 ## Force CPU Options
 ### Mash airdodge
