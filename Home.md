@@ -42,9 +42,9 @@ CPUs will hold a normal shield.
 ### Specified Direction
 CPUs DI in the direction specified by the taunt text.
 
-#### https://gfycat.com/ZanyTinyGemsbuck
+#### https://gfycat.com/MagnificentEnchantedAlpineroadguidetigerbeetle
 
 ### Random Direction
 CPUs DI randomly in or away.
 
-#### https://gfycat.com/MagnificentEnchantedAlpineroadguidetigerbeetle
+#### https://gfycat.com/ZanyTinyGemsbuck
